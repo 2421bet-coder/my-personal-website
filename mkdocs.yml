@@ -3,6 +3,12 @@ site_url: https://2421bet-coder.github.io/my-personal-website/
 theme:
   name: material
 
+plugins:
+  - search:
+      lang: zh
+      separator: '[\s\-\u200b]+'
+      jieba_dict_user: jieba_userdict.txt
+
 nav:
   - 首页: index.md
 
