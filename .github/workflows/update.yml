@@ -15,6 +15,6 @@ jobs:
       - name: 安装依赖
         run: |
           python -m pip install --upgrade pip
-          pip install mkdocs mkdocs-material
+          pip install mkdocs mkdocs-material jieba
       - name: 构建并部署
         run: mkdocs gh-deploy --force
